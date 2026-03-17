@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" type="imagex/png" href="imagens/CDCA.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Cidadania Activa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <h1 class="logo">Centro de Cidadania Activa</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="quemsomos.html">Quem Somos</a></li>
+                    <li class="dropdown">
+    <a href="oquefazemos.html">O que Fazemos <span class="arrow">▾</span></a>
+    <ul class="submenu">
+        <li class="has-children">
+            <a href="complementares.html">Projetos Complementares <span class="arrow-side">▸</span></a>
+            <ul class="submenu-nested">
+                <li><a href="março-mulher.html">Março Mulher</a></li>
+                <li><a href="maio.html">Atividades pelo Diálogo Intercultural</a></li>
+                <li><a href="ecool.html">Ecool - fazemos bom Ambiente</a></li>
+                <li><a href="querfazerparte.html">Quer Fazer Parte</a></li>
+            </ul>
+        </li>
+        <li class="has-children">
+    <a href="acompanhamento.html">Acompanhamento Pessoal e Personalizado <span class="arrow-side">▸</span></a>
+    <ul class="submenu-nested">
+        <li class="has-children">
+            <a href="orientação.html">Escuta e Orientação <span class="arrow">▾</span></a>
+            <ul class="submenu-nested">
+                <li><a href="psicossocial.html">Psicossocial</a></li>
+                <li><a href="social.html">Social</a></li>
+                <li><a href="procuradeemprego.html">Procura de Emprego</a></li>
+                <li><a href="proprioemprego.html">Apoio ao desenvolvimento de projetos de alto emprego</a></li>            
+            </ul>
+        </li>
+
+        <li class="has-children">
+            <a href="promocaodinamicas.html">Promoção de Dinâmicas de Cidadania <span class="arrow">▾</span></a>
+            <ul class="submenu-nested">
+                <li><a href="projetos-individuais.html">Projetos de cidadania pré-profissionais</a></li>
+                <li><a href="participacaocidada.html">Voluntariado e participação cidadã</a></li>
+            </ul>
+        </li>
+    </ul>
+</li>
+    </ul>
+</li>
+                    <li><a href="oficinas.html">Oficinas</a></li>
+                    <li><a href="voluntariado.html">Grupo de Voluntariado</a></li>
+                    <li><a href="agenda.html">Agenda</a></li>
+                    <li><a href="contactos.html" class="btn-contact-nav">Contactos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="split-wrapper" id="splitWrapper">
+        
+        <div class="split-left">
+            <div class="text-content" data-aos="fade-up">
+                <h2>Quem <span>Somos</span></h2>
+                <p>
+                    O Cd’CA é um centro de recursos das populações dos concelhos de Palmela e Setúbal, em funcionamento desde 2007.
+
+É gerido por uma parceria constituída pela SEIES – Sociedade de Estudos e Intervenção em Engenharia Social, as Câmaras Municipais de Palmela e de Setúbal, o ICE - Instituto das Comunidades Educativas e o CDSSS – Centro Distrital de Segurança Social de Setúbal. O funcionamento base do Cd’CA é financiado pelo CDSSS, através de um acordo com a SEIES de Centro Comunitário.
+
+ 
+
+<br><b style="font-size: 18px;">A nossa missão</b> <br>
+
+Promover a cidadania ativa; <br>
+
+Fomentar a aprendizagem formal e informal;<br>
+
+Apoiar iniciativas de carácter cívico e de inserção (social e profissional);<br>
+
+Disponibilizar apoio a pessoas em situação difícil;<br>
+
+Desenvolver redes de parceria com as instituições de Setúbal e Palmela;<br>
+
+Realizar projetos de intervenção e animação comunitária.
+                </p>
+                <div class="link-more">
+                    <a style="text-decoration: none;color: var(--text-muted); color: var(--primary);" href="https://www.cooperativaseies.org/index.php/projectamos-o-que-2">Saiba mais...</a>
+                    <span id="arrowIcon">→</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="split-right" onclick="toggleTeam(true)">
+            <button class="btn-back-split" onclick="toggleTeam(false); event.stopPropagation();">← Voltar</button>
+            
+            <div class="team-trigger-content">
+                <h2>Equipa</h2>
+                <p class="expand-txt">Expandir</p>
+            </div>
+
+            <div class="team-full-content">
+                <div class="team-header">
+                    <h2 style="text-align: center;">Nossa Equipa</h2>
+                </div>
+
+                <div class="team-grid-split">
+                    <div class="team-card-special">
+                        <div class="photo-container orange-border">
+                            <img style="height: 250px; width: 250px; object-fit: cover; border-radius: 50%;" src="imagens/Lucilia.png" alt="Membro Equipa">
+                        </div>
+                        <h4>Lucília Santos</h4>
+                        <span class="member-role">Psicóloca do Cd'CA e sócia-trabalhadora da SEIES</span>
+                        <p>Desde 2008, exerce a função de psicóloga do Centro de Cidadania Ativa e tem coordenado projetos em diferentes áreas: empregabilidade, participação, cidadania, igualdade, juventude, diálogo intercultural e desenvolvimento sustentável.</p>
+                    </div>
+
+                    <div class="team-card-special">
+                        <div class="photo-container blue-border">
+                            <img src="caminho/da/foto2.jpg" alt="Membro Equipa">
+                        </div>
+                        <h4>Nome do Profissional</h4>
+                        <span class="member-role">Cargo / Função</span>
+                        <p>Breve descrição das responsabilidades e especialidade deste membro.</p>
+                    </div>
+
+                    <div class="team-card-special">
+                        <div class="photo-container green-border">
+                            <img src="caminho/da/foto3.jpg" alt="Membro Equipa">
+                        </div>
+                        <h4>Nome do Profissional</h4>
+                        <span class="member-role">Cargo / Função</span>
+                        <p>Breve descrição das responsabilidades e especialidade deste membro.</p>
+                    </div>
+
+                    <div class="team-card-special">
+                        <div class="photo-container green-border">
+                            <img src="caminho/da/foto3.jpg" alt="Membro Equipa">
+                        </div>
+                        <h4>Nome do Profissional</h4>
+                        <span class="member-role">Cargo / Função</span>
+                        <p>Breve descrição das responsabilidades e especialidade deste membro.</p>
+                    </div>
+
+                    <div class="team-card-special">
+                        <div class="photo-container green-border">
+                            <img src="caminho/da/foto3.jpg" alt="Membro Equipa">
+                        </div>
+                        <h4>Nome do Profissional</h4>
+                        <span class="member-role">Cargo / Função</span>
+                        <p>Breve descrição das responsabilidades e especialidade deste membro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        function toggleTeam(isOpen) {
+            const wrapper = document.getElementById('splitWrapper');
+            const arrow = document.getElementById('arrowIcon');
+            if (isOpen) {
+                wrapper.classList.add('team-active');
+                if(arrow) arrow.style.transform = 'translateX(10px)';
+                setTimeout(() => { AOS.refresh(); }, 600);
+            } else {
+                wrapper.classList.remove('team-active');
+                if(arrow) arrow.style.transform = 'translateX(0)';
+            }
+        }
+    </script>
+</body>
+</html>
